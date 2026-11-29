@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#f5f1e8" />
+    <link rel="icon" type="image/svg+xml" href="./assets/leafthrough-page-turn-DqM61TOn.svg" />
+    <title>2026 作品集</title>
+    <script type="module" crossorigin src="./assets/index-Cohx63_M.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-tDfZ3LZ8.css">
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="./">
+        <img src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20512%20512'%20role='img'%20aria-labelledby='title%20description'%3e%3ctitle%20id='title'%3eLeafThrough%20logo%3c/title%3e%3cdesc%20id='description'%3eAn%20open%20lavender,%20sage,%20and%20charcoal%20magazine%20with%20a%20turning%20page.%3c/desc%3e%3cpath%20fill='%23221E20'%20d='M256%20249c12-32%2029-59%2070-93%2038-22%2083-51%20105-73v256c0%2016-10%2020-23%2022-58%207-107%2022-152%2056Z'%20/%3e%3cpath%20fill='%23BD9EEB'%20d='M93%20156c68%200%20125%2029%20163%2093v168c-38-28-91-48-149-55-8-1-14-8-14-16Z'%20/%3e%3cpath%20fill='%23CFDDCD'%20d='M256%20249c12-32%2029-59%2070-93%2038-22%2083-51%20105-73v120c-1%2034-13%2062-43%2082-38%2026-82%2041-108%2080-13%2019-20%2037-24%2052Z'%20/%3e%3c/svg%3e" alt="" />
+        <span>2026 作品集</span>
+      </a>
+      <button class="resume-trigger" type="button" aria-haspopup="dialog" aria-controls="resume-dialog">
+        个人简历
+      </button>
+    </header>
+    <div class="workspace">
+      <main class="stage">
+        <div class="reader-mount">
+          <div class="magazine"></div>
+          <div class="reader-loading" data-loading="center">
+            <span class="reader-spinner" data-side="center" aria-hidden="true"></span>
+            <span class="reader-spinner" data-side="left" aria-hidden="true"></span>
+            <span class="reader-spinner" data-side="right" aria-hidden="true"></span>
+            <span class="reader-status" role="status" id="reader-status">加载中…</span>
+            <button type="button" id="reader-retry" hidden>图片加载失败，重试</button>
+          </div>
+        </div>
+        <div class="stage-nav" role="group" aria-label="翻页">
+          <button class="stage-arrow" id="previous-page" type="button" aria-label="上一页" disabled>←</button>
+          <span class="page-indicator"></span>
+          <button class="stage-arrow" id="next-page" type="button" aria-label="下一页" disabled>→</button>
+        </div>
+      </main>
+    </div>
+    <dialog class="resume-dialog" id="resume-dialog" aria-labelledby="resume-title">
+      <h1 id="resume-title">个人简历</h1>
+      <p>简历正在准备中。</p>
+      <form method="dialog">
+        <button type="submit" autofocus>关闭</button>
+      </form>
+    </dialog>
+  </body>
+</html>
